@@ -1,6 +1,25 @@
 const projects = [
   {
     number: "01",
+    title: "ERPNext Retailer Shop POS & Business Management",
+    category: "ERPNext / Frappe · Retailer Shop POS",
+    description:
+      "An ERPNext POS project for a retailer shop, with variable-price sales, ledgers, transaction records, supplier and employee details, expenses, data backups, and daily, weekly, monthly, and yearly reports.",
+    preview: {
+      kind: "pos",
+      brand: "RETAILER SHOP",
+      label: "ERPNEXT POS",
+      eyebrow: "RETAIL OPERATIONS",
+      title: "One view of the shop.",
+      description: "Sales, records, expenses, and reporting.",
+      items: ["Variable-price sales", "Ledgers & transactions", "Suppliers, staff & reports"],
+      caption: "Illustrative ERPNext project preview · not a live POS",
+      alt: "Illustrative ERPNext retailer shop POS preview showing sales, ledger, supplier, staff, and reporting features",
+    },
+    status: "Concept preview",
+  },
+  {
+    number: "02",
     title: "Yovarin — Enterprise Architecture",
     category: "My Company · ERPNext / SaaS",
     description:
@@ -11,7 +30,7 @@ const projects = [
     alt: "Screenshot of the live Yovarin enterprise architecture homepage",
   },
   {
-    number: "02",
+    number: "03",
     title: "React Personal Portfolio",
     category: "Frontend · Live",
     description:
@@ -22,7 +41,7 @@ const projects = [
     status: "Visit live site",
   },
   {
-    number: "03",
+    number: "04",
     title: "GlobalPath Visa Website",
     category: "Consultancy · Live",
     description:
@@ -33,7 +52,7 @@ const projects = [
     status: "Visit live site",
   },
   {
-    number: "04",
+    number: "05",
     title: "AURA E-Commerce Storefront",
     category: "Technology · Live MERN e-commerce",
     description:
@@ -44,7 +63,7 @@ const projects = [
     status: "Visit live site",
   },
   {
-    number: "05",
+    number: "06",
     title: "Raj Meena Fashion Store",
     category: "Fashion · Live storefront",
     description:
@@ -55,7 +74,7 @@ const projects = [
     status: "Visit live site",
   },
   {
-    number: "06",
+    number: "07",
     title: "Al Haiwan Genetics",
     category: "ERPNext / Frappe · Practical work",
     description:
@@ -78,7 +97,7 @@ const projects = [
     status: "Implementation experience",
   },
   {
-    number: "07",
+    number: "08",
     title: "Full-Stack Development Learning Project",
     category: "React / Next.js · In progress",
     description:
@@ -95,25 +114,6 @@ const projects = [
       alt: "Illustrative application architecture preview for the in-progress development project",
     },
     status: "In progress",
-  },
-  {
-    number: "08",
-    title: "ERPNext Shop POS & Business Management",
-    category: "ERPNext / Frappe · POS & retail operations",
-    description:
-      "An ERPNext shop POS project for variable-price sales, ledgers, transaction records, supplier and employee details, expenses, data backups, and daily, weekly, monthly, and yearly reports.",
-    preview: {
-      kind: "pos",
-      brand: "ERPNEXT · SHOP",
-      label: "POS · FRAPPE",
-      eyebrow: "RETAIL OPERATIONS",
-      title: "One view of the shop.",
-      description: "Sales, records, expenses, and reporting.",
-      items: ["Variable-price sales", "Ledgers & transactions", "Suppliers, staff & reports"],
-      caption: "Illustrative ERPNext project preview · not a live POS",
-      alt: "Illustrative ERPNext shop POS preview showing sales, ledger, supplier, staff, and reporting features",
-    },
-    status: "Concept preview",
   },
 ];
 
