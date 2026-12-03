@@ -503,6 +503,16 @@ main {
   height: 100%;
 }
 
+.project-action-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
 .project-image-preview::after {
   display: none;
 }

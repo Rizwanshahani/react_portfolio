@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 const accessMessage =
-  "Only admins can view this project. Redirecting you to the contact form to arrange a meeting.";
+  "Contact the admin to arrange a meeting for a walkthrough of this project.";
 
 export default function ProjectDestination({
   href,
@@ -14,11 +14,11 @@ export default function ProjectDestination({
   children,
 }) {
   const [showToast, setShowToast] = useState(false);
-  const redirectTimer = useRef(null);
+  const toastTimer = useRef(null);
 
   useEffect(
     () => () => {
-      window.clearTimeout(redirectTimer.current);
+      window.clearTimeout(toastTimer.current);
     },
     []
   );
@@ -30,25 +30,36 @@ export default function ProjectDestination({
     }
 
     event.preventDefault();
-    window.clearTimeout(redirectTimer.current);
+    window.clearTimeout(toastTimer.current);
     setShowToast(true);
-    redirectTimer.current = window.setTimeout(() => {
-      window.location.assign(href);
-    }, 1600);
+    toastTimer.current = window.setTimeout(() => {
+      setShowToast(false);
+    }, 5000);
   }
 
   return (
     <>
-      <a
-        className={className}
-        href={href}
-        target={external ? "_blank" : undefined}
-        rel={external ? "noreferrer" : undefined}
-        aria-label={ariaLabel}
-        onClick={restricted ? handleClick : undefined}
-      >
-        {children}
-      </a>
+      {href ? (
+        <a
+          className={className}
+          href={href}
+          target={external ? "_blank" : undefined}
+          rel={external ? "noreferrer" : undefined}
+          aria-label={ariaLabel}
+          onClick={restricted ? handleClick : undefined}
+        >
+          {children}
+        </a>
+      ) : (
+        <button
+          className={`${className || ""} project-action-button`}
+          type="button"
+          aria-label={ariaLabel}
+          onClick={handleClick}
+        >
+          {children}
+        </button>
+      )}
       {showToast && (
         <div className="project-access-toast" role="status" aria-live="polite">
           {accessMessage}

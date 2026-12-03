@@ -5,6 +5,8 @@ const projects = [
     category: "ERPNext / Frappe · Retailer Shop POS",
     description:
       "An ERPNext POS project for a retailer shop, with variable-price sales, ledgers, transaction records, supplier and employee details, expenses, data backups, and daily, weekly, monthly, and yearly reports.",
+    restricted: true,
+    actionLabel: "Contact admin for a meeting",
     preview: {
       kind: "pos",
       brand: "RETAILER SHOP",

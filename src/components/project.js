@@ -5,7 +5,7 @@ import ProjectDestination from "./project-destination";
 function ProjectLink({ project, className, ariaLabel, children }) {
   const href = project.href || project.contactHref;
 
-  if (!href) return children;
+  if (!href && !project.restricted) return children;
 
   return (
     <ProjectDestination
@@ -70,7 +70,9 @@ function Project({ showMoreLink = true, showHeading = true }) {
       )}
       <div className="project-grid">
         {displayedProjects.map((project) => {
-          const hasDestination = Boolean(project.href || project.contactHref);
+          const hasDestination = Boolean(
+            project.href || project.contactHref || project.restricted
+          );
 
           return (
             <article className="project-card" key={project.number}>
