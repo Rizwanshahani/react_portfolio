@@ -550,6 +550,13 @@ main {
     #151b26;
 }
 
+.project-preview-pos {
+  --preview-accent: #a7c7ad;
+  background:
+    radial-gradient(ellipse at 80% 45%, rgba(67, 133, 100, 0.34), transparent 50%),
+    #17221d;
+}
+
 .project-preview-topbar {
   display: flex;
   align-items: center;
@@ -676,13 +683,15 @@ main {
 }
 
 .project-preview-erp .project-preview-art,
-.project-preview-stack .project-preview-art {
+.project-preview-stack .project-preview-art,
+.project-preview-pos .project-preview-art {
   grid-template-columns: 1fr;
   gap: 5px;
 }
 
 .project-preview-erp .project-preview-item,
-.project-preview-stack .project-preview-item {
+.project-preview-stack .project-preview-item,
+.project-preview-pos .project-preview-item {
   min-height: 22px;
   justify-content: flex-start;
   padding: 5px 7px;
@@ -692,7 +701,8 @@ main {
 }
 
 .project-preview-erp .project-preview-item::before,
-.project-preview-stack .project-preview-item::before {
+.project-preview-stack .project-preview-item::before,
+.project-preview-pos .project-preview-item::before {
   width: 6px;
   height: 6px;
   flex: 0 0 auto;

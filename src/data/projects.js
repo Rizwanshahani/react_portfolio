@@ -96,6 +96,25 @@ const projects = [
     },
     status: "In progress",
   },
+  {
+    number: "08",
+    title: "ERPNext Shop POS & Business Management",
+    category: "ERPNext / Frappe · POS & retail operations",
+    description:
+      "An ERPNext shop POS project for variable-price sales, ledgers, transaction records, supplier and employee details, expenses, data backups, and daily, weekly, monthly, and yearly reports.",
+    preview: {
+      kind: "pos",
+      brand: "ERPNEXT · SHOP",
+      label: "POS · FRAPPE",
+      eyebrow: "RETAIL OPERATIONS",
+      title: "One view of the shop.",
+      description: "Sales, records, expenses, and reporting.",
+      items: ["Variable-price sales", "Ledgers & transactions", "Suppliers, staff & reports"],
+      caption: "Illustrative ERPNext project preview · not a live POS",
+      alt: "Illustrative ERPNext shop POS preview showing sales, ledger, supplier, staff, and reporting features",
+    },
+    status: "Concept preview",
+  },
 ];
 
 export default projects;
